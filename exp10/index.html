@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase Responsive Navbar</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; }
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #222; color: white; padding: 14px 20px; flex-wrap: wrap; }
+.logo { font-size: 21px; font-weight: bold; }
+#menu-toggle { display: none; }
+.menu { display: flex; align-items: center; gap: 20px; }
+.menu a, .actions a { color: white; text-decoration: none; padding: 8px; }
+.actions { display: flex; gap: 10px; }
+.hamburger { display: none; font-size: 25px; cursor: pointer; }
+main { padding: 15px; }
+@media (max-width: 700px) {
+  .hamburger { display: block; }
+  .menu, .actions { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 5px; }
+  #menu-toggle:checked ~ .menu,
+  #menu-toggle:checked ~ .actions { display: flex; }
+  .menu a, .actions a { width: 100%; }
+}
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="logo">ShopEase</div>
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">☰</label>
+  <div class="menu">
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Categories</a>
+    <a href="#">Deals</a>
+    <a href="#">Contact</a>
+  </div>
+  <div class="actions">
+    <a href="#">Cart 🛒</a>
+    <a href="#">Login</a>
+  </div>
+</nav>
+<main>
+  <h3>Welcome to ShopEase!</h3>
+  <p>Your one-stop destination for all shopping needs.</p>
+</main>
+</body>
+</html>

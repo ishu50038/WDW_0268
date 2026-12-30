@@ -12,4 +12,3 @@
 | 8. Student Profile Cards | [View output](https://ishu50038.github.io/WDW_0268/exp8/) | [View code](exp8/index.html) |
 | 9. Product Grid | [View output](https://ishu50038.github.io/WDW_0268/exp9/) | [View code](exp9/index.html) |
 | 10. Responsive Navbar | [View output](https://ishu50038.github.io/WDW_0268/exp10/) | [View code](exp10/index.html) |
-| 11. TechStore Product Details | [View output](https://ishu50038.github.io/WDW_0268/techstore/) | [View code](techstore/index.html) |

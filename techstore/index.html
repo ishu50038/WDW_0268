@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore | Product Details</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Verdana, sans-serif; background: #f4f8fb; color: #111; padding: 20px; }
+    .page { max-width: 960px; margin: auto; border: 3px solid #0b2a52; border-radius: 16px; padding: 4px; background: #fff; }
+    header { background: #0b2247; color: #fff; padding: 18px 22px; border-radius: 10px; }
+    header h1 { font-size: 1.6rem; }
+    .tagline { padding: 8px 22px; font-size: 0.85rem; color: #555; }
+    nav { background: #0d3a6e; padding: 10px 22px; }
+    nav a { color: #fff; text-decoration: none; font-weight: bold; margin-right: 20px; }
+    nav a:hover { text-decoration: underline; }
+    main { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; margin: 20px; padding: 24px; border: 1px solid #c5d3df; border-radius: 10px; }
+    figure { flex: 1 1 280px; }
+    figure svg { width: 100%; height: auto; }
+    .details { flex: 1 1 320px; }
+    h2 { font-size: 1.4rem; margin-bottom: 8px; }
+    h3 { font-size: 1.05rem; margin: 22px 0 8px; }
+    ul { padding-left: 20px; line-height: 1.8; font-size: 0.9rem; }
+    .buy { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+    .price { color: #b23a2a; font-size: 1.4rem; font-weight: bold; margin-right: 10px; }
+    button { border: none; border-radius: 6px; padding: 10px 18px; color: #fff; font-weight: bold; cursor: pointer; }
+    .buy-now { background: #0a72c2; }
+    .add-cart { background: #d67a1f; }
+    button:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>TechStore &nbsp;|&nbsp; Product Details</h1>
+    </header>
+    <p class="tagline">Explore specifications and offers on our latest devices</p>
 
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Offers</a>
+      <a href="#">Support</a>
+    </nav>
+
+    <main>
+      <figure>
+        <svg viewBox="0 0 300 170" role="img" aria-label="Laptop illustration">
+          <rect x="30" y="5" width="240" height="135" rx="8" fill="#1b2430"/>
+          <rect x="38" y="13" width="224" height="119" fill="#2b86d9"/>
+          <circle cx="150" cy="90" r="55" fill="#35b8e0" opacity="0.85"/>
+          <polygon points="30,140 270,140 298,165 2,165" fill="#c3cbd3"/>
+        </svg>
+      </figure>
+
+      <section class="details">
+        <h2>UltraBook Pro 14</h2>
+        <p>Lightweight performance laptop</p>
+
+        <h3>Specifications</h3>
+        <ul>
+          <li>16 GB RAM | 512 GB SSD</li>
+          <li>14-inch Full HD display</li>
+          <li>Long battery life</li>
+          <li>1-year manufacturer warranty</li>
+        </ul>
+
+        <div class="buy">
+          <span class="price">₹84,900</span>
+          <button type="button" class="buy-now">Buy Now</button>
+          <button type="button" class="add-cart">Add to Cart</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
